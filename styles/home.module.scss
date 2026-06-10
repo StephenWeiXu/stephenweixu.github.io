@@ -1,0 +1,218 @@
+@use "settings" as *;
+
+.hero {
+  background-image: url("/images/background.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.4);
+  padding: 18rem 2rem;
+  text-align: center;
+  color: $base-white;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.occupation {
+  font-size: 18px;
+  margin: 0 0 1rem 0;
+}
+
+.socialIcons {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  font-size: 25px;
+
+  a {
+    color: $base-white;
+    text-decoration: none;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+}
+
+.section {
+  padding: 5rem;
+  text-align: center;
+
+  @media (max-width: $breakpoint-md) {
+    padding: 3rem 2rem;
+  }
+
+  h2 {
+    margin: 0 0 3rem 0;
+  }
+}
+
+.skillsSection {
+  background: #fff;
+}
+
+.workSection {
+  background: #eee;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  @media (max-width: $breakpoint-lg) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skillItem {
+  text-align: center;
+
+  img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.skillName {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.skillList {
+  font-size: 15px;
+  color: #555;
+  margin-top: 0.25rem;
+}
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: $breakpoint-lg) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: $breakpoint-sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.projectCard {
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: box-shadow 0.3s;
+  text-align: left;
+
+  &:hover {
+    box-shadow: 0 8px 17px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.15);
+  }
+}
+
+.projectImage {
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+
+.projectBody {
+  padding: 1.5rem;
+}
+
+.projectTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 0.75rem 0;
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.label {
+  background: #6c757d;
+  color: #fff;
+  font-size: 12px;
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 2rem;
+}
+
+.modalContent {
+  background: #fff;
+  border-radius: 8px;
+  max-width: 800px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+
+  @media (max-width: $breakpoint-md) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.modalImage {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.modalDesc {
+  h3 {
+    font-size: 18px;
+    margin: 0 0 0.75rem 0;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  float: right;
+  color: #555;
+}

@@ -1,43 +1,20 @@
 {
-  "name": "thetreeoflife",
-  "version": "0.1.0",
-  "homepage": "https://stephenweixu.github.io",
-  "description": "The Tree of Life",
-  "main": "index.js",
+  "name": "stephenweixu.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wei Xu - Personal Website",
   "scripts": {
-    "develop": "gatsby develop",
-    "start": "gatsby develop",
-    "build": "gatsby build",
-    "serve": "gatsby serve",
-    "clean": "gatsby clean",
-    "deploy": "gatsby build --prefix-paths && gh-pages -d public && cp -r public/* docs/ && rm -rf public"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
-  "author": "The Tree of Life",
-  "license": "ISC",
   "dependencies": {
-    "bootstrap": "^4.4.1",
-    "font-awesome": "^4.7.0",
-    "npm": "^6.14.4",
-    "prismjs": "^1.20.0",
-    "react": "^16.13.1",
-    "react-bootstrap": "^1.0.0",
-    "react-dom": "^16.13.1",
-    "react-helmet": "^6.0.0",
-    "react-scrollspy-nav": "^1.3.0",
-    "sharp": "^0.32.0"
+    "buttercms": "^3.0.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
-    "gatsby": "^3.14.6",
-    "gatsby-plugin-copy-files": "^1.1.0",
-    "gatsby-plugin-google-gtag": "^3.14.0",
-    "gatsby-plugin-manifest": "^3.14.0",
-    "gatsby-plugin-s3": "^0.3.8",
-    "gatsby-plugin-sass": "^4.4.0",
-    "gatsby-plugin-sitemap": "^4.0.0",
-    "gatsby-source-buttercms": "^2.1.4",
-    "gatsby-source-filesystem": "^3.15.0",
-    "gh-pages": "^3.1.0",
-    "sass": "^1.32.12",
-    "stylelint": "^9.2.0"
+    "sass": "^1.89.0"
   }
 }
