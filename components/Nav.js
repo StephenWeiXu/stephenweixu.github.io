@@ -6,8 +6,8 @@ export default function Nav() {
     <nav className={styles.topBar}>
       <Link href="/" className={styles.signatureIcon} aria-label="Home" />
       <ul className={styles.navLinks}>
-        <li><Link href="/">Home</Link></li>
-        <li><Link href="/blog">Blog</Link></li>
+        <li><Link href="/about">About</Link></li>
+        <li><Link href="/">Blog</Link></li>
       </ul>
     </nav>
   );
