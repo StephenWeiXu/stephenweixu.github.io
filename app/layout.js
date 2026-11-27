@@ -4,9 +4,9 @@ import Footer from '../components/Footer';
 
 export const metadata = {
   title: 'Wei Xu - Software Engineering Manager',
-  description: 'Wei Xu, Software Engineering Manager based in NYC. Full stack web development, machine learning, and CI/CD.',
+  description: 'Wei Xu, Software Engineering Manager and recreational writer based in NYC. Full stack web development, machine learning, and CI/CD.',
   icons: {
-    icon: '/images/favicon-tab.png',
+    icon: '/images/favicon-black.png',
   },
 };
 

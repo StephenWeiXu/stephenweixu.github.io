@@ -3,15 +3,63 @@ import styles from '../../styles/home.module.scss';
 
 export const metadata = {
   title: 'About | Wei Xu',
-  description: 'Wei Xu, Software Engineering Manager based in NYC. Full stack web development, machine learning, and CI/CD.',
+  description: 'Wei Xu, Software Engineering Manager at Amazon in NYC. Engineering leadership, generative AI and MLOps, full stack web development, and cloud & DevOps.',
 };
+
+const EXPERIENCE = [
+  {
+    company: 'Amazon',
+    title: 'Software Development Manager',
+    dates: 'Apr 2024 – Present',
+    location: 'New York, NY',
+    highlights: [
+      'Lead an engineering team building generative-AI image and asset generation pipelines for e-commerce at global scale.',
+      'Partner with research scientists and product managers to turn ML research into reliable production systems, and own roadmap and resource planning for the team.',
+      'Grow and mentor engineers toward promotion, run the internship program, and champion team-wide adoption of AI coding assistants and agentic tooling.',
+    ],
+  },
+  {
+    company: 'Amazon',
+    title: 'Software Development Engineer → Senior SDE',
+    dates: 'Jul 2019 – Apr 2024',
+    location: 'New York, NY',
+    highlights: [
+      'Led design and launch of 3D virtual try-on features, including inclusive sizing, new pose rendering, and a simulation-based garment draping service.',
+      'Built a 2D-to-3D asset generation pipeline and led MLOps automation that cut model deployment time from weeks to a day.',
+    ],
+  },
+  {
+    company: 'ITHAKA',
+    title: 'Web Application Developer',
+    dates: 'Mar 2016 – Jul 2019',
+    location: 'Ann Arbor, MI',
+    highlights: [
+      'Built and scaled distributed web applications with Python, Django, and AWS.',
+      'Led CI/CD pipeline automation with Kubernetes and Docker across multiple frontend teams.',
+    ],
+  },
+  {
+    company: 'University of Michigan',
+    title: 'M.Eng., Electrical & Computer Engineering',
+    dates: '2016',
+    location: 'Ann Arbor, MI',
+    highlights: [],
+  },
+  {
+    company: 'Tianjin University',
+    title: 'B.Eng., Electrical Engineering',
+    dates: '2014',
+    location: 'Tianjin, China',
+    highlights: [],
+  },
+];
 
 export default function AboutPage() {
   return (
     <>
       <section className={styles.hero}>
         <h1 className={styles.heroTitle}>Hello, I'm WEI XU</h1>
-        <p className={styles.occupation}>A Software Engineering Manager based in NYC</p>
+        <p className={styles.occupation}>Software Engineering Manager building generative-AI systems at Amazon, based in NYC</p>
         <ul className={styles.socialIcons}>
           <li>
             <a href="https://www.linkedin.com/in/wei-xu-75952aab/" target="_blank" rel="noreferrer">
@@ -31,38 +79,72 @@ export default function AboutPage() {
         </ul>
       </section>
 
+      <section className={`${styles.section} ${styles.bioSection}`}>
+        <h2>About Me</h2>
+        <p className={styles.bio}>
+          I'm a software engineering manager at Amazon in New York, where I lead a team building
+          generative-AI image and asset generation pipelines for e-commerce. I care about turning ML
+          research into reliable production systems, growing engineers into owners, and helping teams
+          adopt AI in how they build software. Before managing, I spent years as a hands-on engineer,
+          building 3D virtual try-on experiences and MLOps pipelines at Amazon and web applications at
+          ITHAKA. I also write about engineering and life on my <a href="/">blog</a>.
+        </p>
+      </section>
+
+      <section className={`${styles.section} ${styles.experienceSection}`}>
+        <h2>Experience &amp; Education</h2>
+        <div className={styles.timeline}>
+          {EXPERIENCE.map((role) => (
+            <div key={`${role.company}-${role.dates}`} className={styles.role}>
+              <div className={styles.roleHeader}>
+                <h3 className={styles.roleTitle}>{role.title}</h3>
+                <span className={styles.roleMeta}>{role.dates}</span>
+              </div>
+              <p className={styles.roleCompany}>{role.company} · {role.location}</p>
+              {role.highlights.length > 0 && (
+                <ul className={styles.roleHighlights}>
+                  {role.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))}
+        </div>
+      </section>
+
       <section className={`${styles.section} ${styles.skillsSection}`}>
         <h2>My Skills</h2>
         <div className={styles.skillsGrid}>
           <div className={styles.skillItem}>
-            <img alt="Backend Web Development" src="/images/icon-web-development.png" />
-            <span className={styles.skillName}>Backend Web Development</span>
-            <p className={styles.skillList}>Python, Django/Flask, Java, Spring, GraphQL, MySQL, DynamoDB, AWS Lambda, Apache</p>
+            <img alt="Engineering Leadership" src="/images/icon-leadership.svg" />
+            <span className={styles.skillName}>Engineering Leadership</span>
+            <p className={styles.skillList}>Team Building &amp; Coaching, Talent Development &amp; Promotion, Hiring &amp; Intern Programs, Performance Management</p>
           </div>
           <div className={styles.skillItem}>
-            <img alt="Front-end Web Development" src="/images/icon-responsive-design.png" />
-            <span className={styles.skillName}>Front-end Web Development</span>
-            <p className={styles.skillList}>React, Redux, React Native, Vue, JavaScript, Webpack, HTML/CSS, Bootstrap, SASS</p>
+            <img alt="Generative AI & MLOps" src="/images/icon-data-science.png" />
+            <span className={styles.skillName}>Generative AI &amp; MLOps</span>
+            <p className={styles.skillList}>Generative-AI Pipelines, AWS Bedrock, SageMaker, TensorFlow, LLM APIs, RAG, Agents, Claude Code, MLOps</p>
           </div>
           <div className={styles.skillItem}>
-            <img alt="Machine Learning" src="/images/icon-data-science.png" />
-            <span className={styles.skillName}>Machine Learning</span>
-            <p className={styles.skillList}>AWS SageMaker, Tensorflow, Scikit-learn, Pandas, Jupyter Notebook</p>
+            <img alt="Execution & Delivery" src="/images/icon-agile.png" />
+            <span className={styles.skillName}>Execution &amp; Delivery</span>
+            <p className={styles.skillList}>Roadmap &amp; Resource Planning, Cross-functional Program Management, Stakeholder Alignment, Operational Excellence, Compliance &amp; Budget Management</p>
           </div>
           <div className={styles.skillItem}>
-            <img alt="CI/CD" src="/images/icon-cicd.png" />
-            <span className={styles.skillName}>CI/CD</span>
-            <p className={styles.skillList}>Kubernetes, Docker, Jenkins, AWS ECS, AWS EKS</p>
+            <img alt="Backend Development" src="/images/icon-web-development.png" />
+            <span className={styles.skillName}>Backend Development</span>
+            <p className={styles.skillList}>Python, Java, Django, AWS Lambda, DynamoDB, Spark</p>
           </div>
           <div className={styles.skillItem}>
-            <img alt="Automated Testing" src="/images/icon-automation-testing.png" />
-            <span className={styles.skillName}>Automated Testing &amp; QA</span>
-            <p className={styles.skillList}>Selenium, Appium, Jest, AWS Device Farm</p>
+            <img alt="Front-end Development" src="/images/icon-responsive-design.png" />
+            <span className={styles.skillName}>Front-end Development</span>
+            <p className={styles.skillList}>React, TypeScript, JavaScript, HTML/CSS, SASS</p>
           </div>
           <div className={styles.skillItem}>
-            <img alt="Agile" src="/images/icon-agile.png" />
-            <span className={styles.skillName}>Agile Software Development</span>
-            <p className={styles.skillList}>Scrum, DevOps, Automation</p>
+            <img alt="Cloud & DevOps" src="/images/icon-cicd.png" />
+            <span className={styles.skillName}>Cloud &amp; DevOps</span>
+            <p className={styles.skillList}>Kubernetes, Docker, AWS (ECS, EKS), CI/CD</p>
           </div>
         </div>
       </section>

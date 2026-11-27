@@ -53,6 +53,75 @@
   }
 }
 
+.bioSection {
+  background: #fff;
+}
+
+.bio {
+  max-width: 750px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.experienceSection {
+  background: #eee;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.role {
+  border-left: 3px solid #555;
+  padding-left: 1.5rem;
+  margin-bottom: 2.5rem;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.roleHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.roleTitle {
+  font-size: 18px;
+  margin: 0;
+}
+
+.roleMeta {
+  font-size: 14px;
+  color: #777;
+}
+
+.roleCompany {
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+  margin: 0.25rem 0 0.75rem 0;
+}
+
+.roleHighlights {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+
+  li {
+    margin-bottom: 0.4rem;
+  }
+}
+
 .skillsSection {
   background: #fff;
 }
