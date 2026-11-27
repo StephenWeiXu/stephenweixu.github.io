@@ -3,6 +3,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    # Daily rebuild to pick up ButterCMS post changes (06:00 UTC = 1-2am ET)
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
